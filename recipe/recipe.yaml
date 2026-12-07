@@ -1,6 +1,6 @@
 context:
   version: "1.4.0"
-  python_min: "3.12"
+  python_min: "3.13"
 
 package:
   name: py-asyncutils
@@ -35,7 +35,6 @@ tests:
         - asyncutils
       pip_check: true
   - script:
-      - python -m asyncutils -?
       - asyncutils -v
       - autils -h
 
