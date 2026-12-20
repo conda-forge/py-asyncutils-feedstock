@@ -1,5 +1,5 @@
 context:
-  version: "1.4.4"
+  version: "1.4.5"
   python_min: "3.13"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/py_asyncutils/py_asyncutils-${{ version }}.tar.gz
-  sha256: 45a5a4585ce326ae90bf3abcb98f2e1aeb1e9793a1eb5044596becb3ade51291
+  sha256: af70dfa06a186f16aa4ee93d2a3c509deea17091a312a06e193d189702dc33b5
 
 build:
   script: uv pip install --python ${{ PYTHON }} --no-deps -vv .
